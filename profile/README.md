@@ -9,7 +9,7 @@ HumemAI is an open source organization building memory systems for agentic AI. W
 
 ## Software
 
-- **[arcadedb-embedded-python](https://github.com/humemai/arcadedb-embedded-python)**: ArcadeDB, a multi-model database engine, embedded in Python. [Docs](https://docs.humem.ai/arcadedb/latest/) · [PyPI](https://pypi.org/project/arcadedb-embedded/)
+- **[arcadedb-python](https://github.com/ArcadeData/arcadedb-python)** embeds ArcadeDB in Python. [Installation guide](https://docs.arcadedb.com/arcadedb-python/installation) · [Native package](https://pypi.org/project/arcadedb/) · [JVM package](https://pypi.org/project/arcadedb-jvm/)
 - **[humemdb](https://github.com/humemai/humemdb)**: an embedded multi-model runtime with SQL, Cypher, and exact and approximate vector search. [Docs](https://docs.humem.ai/humemdb/)
 - **[audit-ready-memory](https://github.com/humemai/audit-ready-memory)**: local-first memory for AI agents, with transparent logs, deterministic replay and explicit deletion. [Docs](https://docs.humem.ai/audit-ready-memory/latest/)
 
